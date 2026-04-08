@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Ozon Cleaner",
+  "version": "1.1",
+  "description": "Убирает старые цены, проценты скидки и плашку Распродажа на Ozon",
+  "permissions": [],
+  "host_permissions": ["*://*.ozon.ru/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.ozon.ru/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "icons": {
+    "16": "icon.png",
+    "32": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icon.png",
+      "32": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    },
+    "default_title": "Ozon Cleaner"
+  }
+}
